@@ -5,7 +5,7 @@ HumHub is a feature rich and highly flexible OpenSource Social Network Kit writt
 Only core module access is supported, not optional plugins.
 
 * Administration
-  * Overview
+  * [Overview](https://github.com/petersmithca/humhub-api/wiki/API-User-Overview)
   * Add API User
   * Update API User
   * Delete API User
